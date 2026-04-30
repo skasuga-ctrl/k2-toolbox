@@ -1,0 +1,9 @@
+# Force LF for shell scripts (Mac/Linux requires LF; CRLF breaks shebang)
+*.command text eol=lf
+*.sh text eol=lf
+
+# Force CRLF for Windows batch files
+*.bat text eol=crlf
+
+# Markdown can use auto (Git default)
+*.md text
